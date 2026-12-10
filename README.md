@@ -12,7 +12,6 @@
   <thead>
     <tr>
       <th>Project</th>
-      <th>Contribution</th>
       <th>Tech</th>
       <th>Status</th>
     </tr>
@@ -23,11 +22,6 @@
         <a href="https://github.com/ersinkoc/phonebox"><b>📱 PhoneBox</b></a><br/>
         <sub>Turns an old Android phone into a desk panel for your PC</sub><br/><br/>
         <img src="https://img.shields.io/github/stars/ersinkoc/phonebox?style=flat-square&logo=github&label=Stars"/>
-      </td>
-      <td>
-        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><b>#1427</b></a> · Media: keep the tapped play/pause state until the player catches up<br/>
-        <sub>Fixed the media widget's play/pause button flipping back for 1–2 s after a tap, and added 15 Playwright tests for it.</sub><br/>
-        <img src="https://img.shields.io/badge/+357-2EA043?style=flat-square"/> <img src="https://img.shields.io/badge/−11-CF222E?style=flat-square"/>
       </td>
       <td align="center">
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/><br/>
