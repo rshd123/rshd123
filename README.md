@@ -4,7 +4,7 @@
 </p>
 
 # About Me:
-  Someone who loves to build innovative web solutions along with exploring the world of Aritificial Intelligence & Machine Learning. Currently working on projects that blend creativity with real-world impact. I also have a growing interest in IoT and enjoy experimenting with connected technologies.
+  Someone who loves to build innovative web solutions along with exploring the world of Artificial Intelligence & Machine Learning. Currently working on projects that blend creativity with real-world impact. I also have a growing interest in IoT and enjoy experimenting with connected technologies.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arshadm12/) 
@@ -73,21 +73,62 @@
 
 
 
+# 🌍 My Open Source Contributions:
+
+<p align="center">
+  <a href="https://github.com/search?q=author%3Arshd123+is%3Apr+is%3Amerged+-user%3Arshd123&type=pullrequests">
+    <img src="https://img.shields.io/github/issues-search?query=author%3Arshd123%20is%3Apr%20is%3Amerged%20-user%3Arshd123&label=Merged%20PRs&style=for-the-badge&logo=git-merge&logoColor=white&color=8957E5"/>
+  </a>
+</p>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Contribution</th>
+      <th>Tech</th>
+      <th>Status</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/ersinkoc/phonebox"><b>📱 PhoneBox</b></a><br/>
+        <sub>Turns an old Android phone into a desk panel for your PC</sub><br/><br/>
+        <img src="https://img.shields.io/github/stars/ersinkoc/phonebox?style=flat-square&logo=github&label=Stars"/>
+      </td>
+      <td>
+        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><b>#1427</b></a> · Media: keep the tapped play/pause state until the player catches up<br/>
+        <sub>Fixed the media widget's play/pause button flipping back for 1–2 s after a tap, and added 15 Playwright tests for it.</sub><br/>
+        <img src="https://img.shields.io/badge/+357-2EA043?style=flat-square"/> <img src="https://img.shields.io/badge/−11-CF222E?style=flat-square"/>
+      </td>
+      <td align="center">
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/><br/>
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+      </td>
+      <td align="center">
+        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><img src="https://img.shields.io/badge/Merged-8957E5?style=for-the-badge&logo=git-merge&logoColor=white"/></a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
 # GitHub Stats:
 
 <!-- Alternative Readme Streak Stats -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=rshd123&theme=dark" />
 
-
-### 
-<img src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" atl="gif" height=300>
+<br/>
+<img src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" alt="gif" height=300>
 <br/>
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" height=225 /> 
 
 <!-- ### 🔝 Top Contributed Repo -->
 <!-- <img src="https://github-profile-trophy.vercel.app/?username=rshd123&theme=onedark" alt="Trophies" /> -->
 
-![snake gif](https://github.com/rshd123/rshd123/blob/output/github-snake-dark.svg)
+![snake gif](https://raw.githubusercontent.com/rshd123/rshd123/output/github-snake-dark.svg)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
