@@ -101,49 +101,6 @@
 </div>
 
 
-
-# 🌍 My Open Source Contributions:
-
-<p align="center">
-  <a href="https://github.com/search?q=author%3Arshd123+is%3Apr+is%3Amerged+-user%3Arshd123&type=pullrequests">
-    <img src="https://img.shields.io/github/issues-search?query=author%3Arshd123%20is%3Apr%20is%3Amerged%20-user%3Arshd123&label=Merged%20PRs&style=for-the-badge&logo=git-merge&logoColor=white&color=8957E5"/>
-  </a>
-</p>
-
-<table align="center">
-  <thead>
-    <tr>
-      <th>Project</th>
-      <th>Contribution</th>
-      <th>Tech</th>
-      <th>Status</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">
-        <a href="https://github.com/ersinkoc/phonebox"><b>📱 PhoneBox</b></a><br/>
-        <sub>Turns an old Android phone into a desk panel for your PC</sub><br/><br/>
-        <img src="https://img.shields.io/github/stars/ersinkoc/phonebox?style=flat-square&logo=github&label=Stars"/>
-      </td>
-      <td>
-        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><b>#1427</b></a> · Media: keep the tapped play/pause state until the player catches up<br/>
-        <sub>Fixed the media widget's play/pause button flipping back for 1–2 s after a tap, and added 15 Playwright tests for it.</sub><br/>
-        <img src="https://img.shields.io/badge/+357-2EA043?style=flat-square"/> <img src="https://img.shields.io/badge/−11-CF222E?style=flat-square"/>
-      </td>
-      <td align="center">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/><br/>
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
-      </td>
-      <td align="center">
-        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><img src="https://img.shields.io/badge/Merged-8957E5?style=for-the-badge&logo=git-merge&logoColor=white"/></a>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-
-
 # GitHub Stats:
 
 <!-- Alternative Readme Streak Stats -->
