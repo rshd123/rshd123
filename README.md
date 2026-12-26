@@ -1,19 +1,41 @@
 <div align="center">
-<p align="center" >
-  <img src="Keep calm and code on !.png" alt="KeepCalmandCodeOn" width="100%"  />
-</p>
 
-# About Me:
-  Someone who loves to build innovative web solutions along with exploring the world of Artificial Intelligence & Machine Learning. Currently working on projects that blend creativity with real-world impact. I also have a growing interest in IoT and enjoy experimenting with connected technologies.
+<!-- <img src="Keep%20calm%20and%20code%20on%20!.png" alt="Keep Calm and Code On" width="100%" /> -->
 
-# 🌍 My Open Source Contributions:
+<!-- <br/><br/> -->
+<h1>Hey there, I'm Arshad 👋</h1>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=8957E5&center=true&vCenter=true&width=650&lines=Full-Stack+Web+Developer;Building+AI(RAG)+%26+Machine+Learning+Pipelines;IoT+Tinkerer" alt="Full-Stack Web Developer, Building AI(RAG) & Machine Learning Pipelines, IoT Tinkerer" />
 
-<table align="center">
+<!-- <br/><br/> -->
+
+<a href="https://www.linkedin.com/in/arshadm12/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:arshadm1512@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+</div>
+
+<br/>
+
+## 👨‍💻 About Me
+
+<img align="right" src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" alt="Coding animation" width="300"/>
+
+-  I love building **innovative web solutions**
+-  Currently building **LLM and RAG-based systems and pipelines**
+-  Working on projects that blend **creativity with real-world impact**
+-  Also exploring **IoT** and connected technologies
+-  Reach me at **arshadm1512@gmail.com**
+
+<br clear="right"/>
+
+## 🌍 Open Source Contributions
+
+<div align="center">
+<table>
   <thead>
     <tr>
-      <th>Project</th>
-      <th>Tech</th>
-      <th>Status</th>
+      <th width="420">Project</th>
+      <th width="200">Tech</th>
+      <th width="180">Status</th>
     </tr>
   </thead>
   <tbody>
@@ -21,25 +43,21 @@
       <td align="center">
         <a href="https://github.com/ersinkoc/phonebox"><b>📱 PhoneBox</b></a><br/>
         <sub>Turns an old Android phone into a desk panel for your PC</sub><br/><br/>
-        <img src="https://img.shields.io/github/stars/ersinkoc/phonebox?style=flat-square&logo=github&label=Stars"/>
+        <img src="https://img.shields.io/github/stars/ersinkoc/phonebox?style=flat-square&logo=github&label=Stars&color=8957E5" alt="Stars"/>
       </td>
       <td align="center">
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/><br/>
-        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white"/>
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/><br/>
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logoColor=white" alt="Playwright"/>
       </td>
       <td align="center">
-        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><img src="https://img.shields.io/badge/Merged-8957E5?style=for-the-badge&logo=git-merge&logoColor=white"/></a>
+        <a href="https://github.com/ersinkoc/phonebox/pull/1427"><img src="https://img.shields.io/badge/Merged-8957E5?style=for-the-badge&logo=git&logoColor=white" alt="Merged"/></a>
       </td>
     </tr>
   </tbody>
 </table>
+</div>
 
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arshadm12/) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:arshadm1512@gmail.com) 
-
-# Tech Stack:
+## 🛠️ Tech Stack
 <div align="center">
 
   <!-- Core Languages -->
@@ -101,23 +119,20 @@
 </div>
 
 
-# GitHub Stats:
+## 📊 GitHub Stats
 
-<!-- Alternative Readme Streak Stats -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=rshd123&theme=dark" />
+<div align="center">
 
-<br/>
-<img src="https://user-images.githubusercontent.com/74038190/212749695-a6817c5a-a794-462b-afca-1b5ce7dd5e63.gif" alt="gif" height=300>
-<br/>
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" height=225 /> 
+<img src="https://streak-stats.demolab.com?user=rshd123&theme=radical&hide_border=true&border_radius=12" alt="GitHub streak"/>
 
-<!-- ### 🔝 Top Contributed Repo -->
-<!-- <img src="https://github-profile-trophy.vercel.app/?username=rshd123&theme=onedark" alt="Trophies" /> -->
+<br/><br/>
 
-![snake gif](https://raw.githubusercontent.com/rshd123/rshd123/output/github-snake-dark.svg)
+<img src="https://raw.githubusercontent.com/rshd123/rshd123/output/github-snake-dark.svg" alt="Contribution snake" width="95%"/>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br/><br/>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Dev quote"/>
 
 </div>
 
-
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,100:0077B5&height=120&section=footer" alt="" width="100%"/>
