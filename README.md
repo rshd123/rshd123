@@ -135,4 +135,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,100:0077B5&height=120&section=footer" alt="" width="100%"/>
+
